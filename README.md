@@ -1,3 +1,5 @@
+# Name : Jehu Phinehas J
+# Reg : 212224060109
 ## Aim
 To study the identification parameters of a silicon wafer, understand the sequence of wafer dicing, and describe the proper preservation and handling of diced silicon samples.
 
